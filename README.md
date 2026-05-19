@@ -17,7 +17,7 @@ This project uses machine learning to predict whether a machine will fail based 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/machine-failure-prediction.git
+git clone https://github.com/azfar-05/machine-failure-prediction.git
 cd machine-failure-prediction
 
 # Create virtual environment
